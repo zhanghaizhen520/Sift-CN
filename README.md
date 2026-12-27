@@ -39,3 +39,12 @@
 原版项目：[GitHub · Sift](https://github.com/ModernAmusements/sift)
 
 以上功能根据原版项目公开说明整理，具体功能以实际安装版本为准。
+
+
+## 致谢
+
+衷心感谢 [ModernAmusements](https://github.com/ModernAmusements) 和所有参与 [Sift 原项目](https://github.com/ModernAmusements/sift) 的开发者。谢谢你们开发并开源这款实用的 iPhone 相册整理工具，让我们有机会把它带给更多中文用户。
+
+Sift-CN 是基于原项目制作的非官方中文版本。
+
+Copyright (c) 2026 Sift contributors · [MIT 许可证](https://github.com/ModernAmusements/sift/blob/main/LICENSE)
